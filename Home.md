@@ -6,22 +6,17 @@ Researchers from The University of Melbourne are able to run Windows 7 instances
 
 2. Have you requested a resource allocation from Nectar? You’ll receive a default allocation with your trial project (beginning with ‘pt-’), but this usually won’t be sufficient. Decide how many cores you require, and how much volume storage. For the latter, allow around 100GB per instance, plus any additional space needed for your software. You can request resources in the ‘Allocations’ menu in the sidebar. If you’re creating a new project, you’ll have to wait until it’s approved and you have a project ID before proceeding to the next step.
 
-
 2. Send a request to support (support@ehelp.edu.au), letting us know you'd like to run a Windows instance, and require the following:
-* Access to the Windows 7 install image.
-* Access to the melbourne-qh2-uom availability zone
-* Access to the Windows-specific flavors mentioned above, if required.
+
+- Access to the Windows 7 install image.
+- Access to the melbourne-qh2-uom availability zone
+- Access to the Windows-specific flavors mentioned above, if required.
 
 Be sure to provide your project name.
 
-3. Once support has acted upon your request, you should notice a new image in your project.
-
-
-
-Launch an instance from the install image, select your desired flavor, and make sure melbourne-qh2-uom is set as your availability zone (you'll need to select 'Advanced').
+3. Once support has acted upon your request, you should notice a new image in your project. Launch an instance from the install image, select your desired flavor, and make sure melbourne-qh2-uom is set as your availability zone (you'll need to select 'Advanced').
 
 4. Your windows machine will now start, booting from the install image (this is like booting from an install DVD or USB drive). Select your instance, and navigate to the console tab.
-
 
 
 Then click 'Click here to show only console'. This will open a browser interface to your windows machine, and after a few minutes the Windows install tool will start. Work through the install steps, selecting the 'Custom (Advanced)' install option.
