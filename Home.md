@@ -8,9 +8,9 @@ Researchers from The University of Melbourne are able to run Windows 7 instances
 
 
 2. Send a request to support (support@ehelp.edu.au), letting us know you'd like to run a Windows instance, and require the following:
-Access to the Windows 7 install image.
-Access to the melbourne-qh2-uom availability zone
-Access to the Windows-specific flavors mentioned above, if required.
+* Access to the Windows 7 install image.
+* Access to the melbourne-qh2-uom availability zone
+* Access to the Windows-specific flavors mentioned above, if required.
 
 Be sure to provide your project name.
 
